@@ -144,15 +144,17 @@ For settings forms, **FieldGroup** aligns labels and descriptions beside native 
 
 ## Installation
 
-Use an existing **Filament 5** application with **PHP 8.3+**, a native theme build and a purchased FLEX Theme license. The package is currently verified against Filament **5.10.2**; check your application's own components and plugins before production use.
+Use an existing **Filament 5** application with **PHP 8.3+**, a native theme build and a purchased FLEX Theme license. FLEX Theme 1.0.9 was tested with Filament **5.10.2**, **5.11.4**, and **5.12.6**.
 
 **1. Install through the protected Composer repository.**
 
 ```bash
 composer config repositories.flex-theme composer https://license.bjanczak.com/v1/flex-theme/composer/
 composer config --auth http-basic.license.bjanczak.com license YOUR_LEMON_LICENSE_KEY
-composer require flex/theme:^0.1
+composer require flex/theme
 ```
+
+If your project still pins FLEX Theme to `^0.1`, run `composer require flex/theme:^1.0` to update the constraint.
 
 Replace the placeholder with your purchased key. Keep Composer authentication out of version control and public logs; use your CI secret manager for automated builds. You do not need a GitHub token or access to the private repository.
 
